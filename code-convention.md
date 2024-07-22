@@ -1,0 +1,3 @@
+- google java style
+  - https://google.github.io/styleguide/javaguide.html
+  - https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml
