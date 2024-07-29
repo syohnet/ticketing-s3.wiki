@@ -1,1 +1,2 @@
-Welcome to the ticketing-s3 wiki!
+- 코드를 구현한 만큼 why 를 생각하자.
+- 우리가 할 일은 코드 구현 + 코드 리뷰(why 를 탐구하기) 
